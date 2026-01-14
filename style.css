@@ -1,0 +1,112 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Arial, sans-serif;
+}
+
+body {
+  background: #dcdcdc;
+  display:flex;
+  justify-content:center;
+  padding:20px;
+}
+.page{
+    width:794px;
+    height:1123px;
+  ;   
+}
+
+.CV {
+   
+    height:100%;
+    display:flex;
+}
+.left{
+    width:28%;
+    background: silver;
+    color:white;
+    padding:25px;
+}
+.photo img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border: 3px solid rgba(0, 0, 0, 0.95);
+    object-cover:cover;
+    display:block;
+    margin: 0 auto 20px;
+}
+.contact p{
+    font-size:13px;
+    margin-bottom:8px;
+    color:black;
+}
+.section{
+    margin-top:20px;
+}
+.section h3{
+    background: black;
+    padding: 6px;
+    margin: 20px 0 10px;
+    font-size:13px;
+    text-align:center;
+}
+
+.section ul{
+    list-style:none;
+}
+.section li, .section p{
+    font-size:13px;
+    margin-bottom:6px;
+}
+
+.right{
+    width:68%;
+    padding:30px;
+    background: #f1f1f1;
+}
+.right h1{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.right h3{
+    color:gray;
+    margin-bottom:5px;
+    font-size:16px;
+}
+.profil{
+    margin-bottom:25px;
+    font-size:14px;
+    line-height:1.5;
+}
+.experiences-professionnelles h2{
+    background:#000;
+    color:white;
+    padding:3px;
+    margin-bottom:10px;
+    font-size:15px;
+    border-radius:10px;
+}
+.main{
+    margin-top: 0;
+}
+.main h4{
+    font-size:12px;
+    
+   
+}
+.main span{
+    font-size:12px;
+    color:gray;
+}
+.main p{
+    font-size:13px;
+    margin-top:5px;
+}
+.formation h3{
+    background:#000;
+    color:white;
+    border-radius:10px;
+    padding:3px;
+}
